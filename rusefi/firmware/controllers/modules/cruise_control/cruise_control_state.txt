@@ -1,0 +1,60 @@
+struct_no_prefix cruise_control_state_s
+
+!         Off,        Armed,          Engaged,         Suspended,
+  uint8_t cc_cruiseState
+
+  ! bits are separate and are in clumps of 32
+  bit cc_disabled
+  bit cc_off
+  bit cc_armed
+  bit cc_engaged
+  bit cc_dfcoinhibit
+  bit cc_cruiseControlUseVehicleSpeed
+  bit cc_cruiseControlEnabled
+  bit cc_unsafe
+  bit cc_overspeed
+  bit cc_underspeed
+  bit cc_overrpm
+  bit cc_underrpm
+  bit cc_overtps
+  bit cc_badtps
+  bit cc_badpedal
+  bit cc_overpedal
+  bit cc_noetb
+  bit cc_overspeedband
+  bit cc_underspeedband
+  bit cc_overrpmband
+  bit cc_underrpmband
+  bit cc_maxpedal
+  bit cc_accdec_period
+  bit cc_disarm_pending
+  bit cc_pedal_release_pending
+  bit cc_warning
+  bit cc_close_to_limit
+  bit cc_pedal_latched
+  bit cc_in_deadband
+  bit cc_recent_cut
+  bit cc_brake
+  bit cc_clutch_down
+
+
+  float cc_setpoint_speed
+
+  bit cc_clutch_up
+  bit cc_nobrake
+  bit cc_brakePinErrorLatched
+
+  float cc_setpoint_rpm
+  float cc_error_speed
+  float cc_error_rpm
+
+  float cc_adjustment
+
+  float cc_pedalAtEngagePct
+  float cc_tpsSetpoint
+  float cc_etb_target
+  float cc_etb_from_engine
+
+end_struct
+
+

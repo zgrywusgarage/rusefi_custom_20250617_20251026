@@ -1,0 +1,36 @@
+pins:
+  - id: IBUS_INPUT_LEFT
+    class: switch_inputs
+    ts_name: iBus Left
+
+  - id: IBUS_INPUT_LEFT_LONG
+    class: switch_inputs
+    ts_name: iBus Left Long
+
+  - id: IBUS_INPUT_RIGHT
+    class: switch_inputs
+    ts_name: iBus Right
+
+  - id: IBUS_INPUT_RIGHT_LONG
+    class: switch_inputs
+    ts_name: iBus Right Long
+
+  - id: IBUS_INPUT_TEL
+    class: switch_inputs
+    ts_name: iBus Tel
+
+  - id: IBUS_INPUT_TEL_LONG
+    class: switch_inputs
+    ts_name: iBus Tel Long
+
+  - id: IBUS_INPUT_VOL_PLUS
+    class: switch_inputs
+    ts_name: iBus Vol +
+
+  - id: IBUS_INPUT_VOL_MINUS
+    class: switch_inputs
+    ts_name: iBus Vol -
+
+  - id: IBUS_INPUT_RT
+    class: switch_inputs
+    ts_name: iBus R/T

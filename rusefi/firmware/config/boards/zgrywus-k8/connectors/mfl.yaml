@@ -1,0 +1,16 @@
+pins:
+  - id: MFL_INPUT_0
+    class: switch_inputs
+    ts_name: MFL ON
+
+  - id: MFL_INPUT_1
+    class: switch_inputs
+    ts_name: MFL IO
+
+  - id: MFL_INPUT_2
+    class: switch_inputs
+    ts_name: MFL +
+
+  - id: MFL_INPUT_3
+    class: switch_inputs
+    ts_name: MFL -
